@@ -137,7 +137,7 @@ Drop replacements at the same paths, keep the team photo near a 4.5 : 1 aspect r
 
 ## Disclaimer
 
-A **student-prepared educational exercise** by NYU MSFE students. It is **not investment advice**, **not a recommendation to transact in AVGO securities**, and **not for distribution**. Data as of 29 April 2026.
+A **student-prepared educational exercise** by NYU MSFE students, shared publicly as coursework. It is **not investment advice** and **not a recommendation to transact in AVGO securities**. Data as of 29 April 2026.
 
 <br>
 
